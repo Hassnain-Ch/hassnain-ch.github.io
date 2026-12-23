@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zoho developer portfolio</title>
+<meta name="claude:search" content="A one-page portfolio for a freelance Zoho developer, with case studies of Zoho Creator apps, Deluge scripts, Zoho CRM automation and Zoho Analytics work. Visitors read each project's problem, build and result, then follow links to order the matching Fiverr gig. It looks like a clean white and emerald product page with a flow diagram up top. Also called a freelancer portfolio, developer CV page or Zoho consultant website.">
+<meta name="description" content="Hassnain Abbas, Zoho developer: Zoho CRM automation, Deluge scripts and custom functions, Zoho Creator apps, Zoho Analytics dashboards and Zoho API integrations. Case studies with the problem, the build and the result.">
+<meta property="og:title" content="Hassnain Abbas | Zoho CRM, Deluge, Creator and Analytics developer">
+<meta property="og:description" content="Case studies of Zoho Creator apps, Deluge scripts, Zoho CRM workflows and Zoho API integrations.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "name": "Hassnain Abbas",
+      "jobTitle": "Zoho Developer",
+      "knowsAbout": ["Zoho CRM", "Deluge scripting", "Zoho Creator", "Zoho Analytics", "Zoho People", "Zoho WorkDrive", "Zoho Desk", "Zoho Campaigns", "Zoho Flow", "REST API integration", "Webhooks"]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {"@type": "Question", "name": "Can you write or fix a Zoho Deluge script?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. I write Deluge every day: custom functions, form workflows on load, input, validate and submit, API calls with invokeurl, PDF reports from HTML templates, and WorkDrive file automation. I can also find and fix bugs in a script you already have."}},
+        {"@type": "Question", "name": "Can you build a custom Zoho Creator app?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. I build Zoho Creator apps with role-based portals, approval workflows, dashboards and reports, and I connect them to Zoho People, Zoho CRM, WorkDrive and outside APIs."}},
+        {"@type": "Question", "name": "Can you stop duplicate leads in Zoho CRM and automate follow-up emails?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. I set up webforms with a duplicate check on email that updates the existing lead, then workflow rules and scheduled actions that send the right email templates, without extra paid Zoho products."}},
+        {"@type": "Question", "name": "Do you build Zoho Analytics dashboards?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. I sync data from Zoho Creator or Zoho CRM into Zoho Analytics, build KPI dashboards with filters, and set up reports that update on a schedule."}},
+        {"@type": "Question", "name": "How do we start a Zoho project?", "acceptedAnswer": {"@type": "Answer", "text": "Send me a message on Fiverr with what you want to automate or fix in Zoho. I ask a few questions, send a short written plan and a time estimate, and start once you agree."}}
+      ]
+    }
+  ]
+}
+</script>
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#04140d);--ink:light-dark(#0b0b0b,#eef7f2);--soft:light-dark(#4a4f4c,#a9c2b6);
+--em:#00a86b;--emk:light-dark(#00804f,#3fd49a);--pink:light-dark(#ffd6e0,#3a1f28);--pinkk:light-dark(#7a2440,#ffc2d2);
+--panel:light-dark(#f2faf6,#0a2419);--line:light-dark(#d9e7df,#1d3b2e);--onem:#ffffff}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 "Schibsted Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+a{color:var(--emk)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--em);outline-offset:3px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;gap:16px;min-height:60px;flex-wrap:wrap}
+.brand{font-weight:800;font-size:18px;text-decoration:none;color:var(--ink);margin-inline-end:auto}
+nav{display:flex;gap:4px;flex-wrap:wrap}
+nav a{color:var(--ink);text-decoration:none;padding:10px 12px;border-radius:8px;font-weight:500}
+nav a:hover{background:var(--panel)}
+@media(max-width:600px){header{position:static}nav a{padding:8px 8px;font-size:15px}}
+h1,h2,h3{line-height:1.08;margin:0;font-weight:800}
+h1{font-size:clamp(34px,5vw,52px);letter-spacing:-.02em}
+h2{font-size:clamp(28px,3.6vw,40px);letter-spacing:-.015em}
+h3{font-size:22px;line-height:1.2}
+p{margin:0}
+.hero{background:var(--em);color:var(--onem)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:40px;align-items:center;padding-block:56px}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr);padding-block:40px}}
+.hero p.lead{font-size:18px;margin-top:18px;max-width:34em;color:#f1fff8}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 20px;border-radius:10px;font-weight:700;text-decoration:none}
+.btn.dark{background:#0b0b0b;color:#fff}
+.btn.light{background:#fff;color:#0b0b0b}
+.fill{outline:2px dashed var(--pinkk);outline-offset:2px}
+.hero .fill{outline-color:#ffd6e0}
+.flow{background:#ffffff;border-radius:16px;padding:14px;color:#0b0b0b}
+.flow svg{display:block;width:100%;height:auto}
+.skills{border-bottom:1px solid var(--line)}
+.skills .wrap{display:flex;flex-wrap:wrap;gap:8px;padding-block:22px}
+.chip{padding:6px 12px;border-radius:999px;background:var(--panel);border:1px solid var(--line);font-size:15px;font-weight:500}
+section{padding-block:64px}
+.intro{max-width:44em;color:var(--soft);margin-top:12px;font-size:17.5px}
+.cases{display:grid;gap:28px;margin-top:36px}
+.case{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.4fr);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+@media(max-width:860px){.case{grid-template-columns:minmax(0,1fr)}}
+.case .side{background:var(--panel);padding:28px;display:flex;flex-direction:column;gap:14px}
+.case .tag{align-self:flex-start;background:var(--pink);color:var(--pinkk);font-weight:700;font-size:14px;padding:4px 10px;border-radius:6px}
+.case .side p{color:var(--soft)}
+.case .tools{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto}
+.case .tools span{font-size:13.5px;padding:3px 9px;border-radius:6px;background:var(--bg);border:1px solid var(--line)}
+.case .body{padding:28px;display:grid;gap:18px}
+.case h4{margin:0 0 6px;font-size:16px;color:var(--emk)}
+.case ul{margin:0;padding-inline-start:20px}
+.case li{margin-block:4px}
+.result{background:var(--em);color:var(--onem);border-radius:12px;padding:14px 16px;font-weight:500}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,120px),1fr));gap:10px}
+.kpis div{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 14px;display:grid;gap:4px}
+.kpis b{font-size:16px;line-height:1.2}
+.kpis i{display:block;height:8px;border-radius:4px;background:var(--em);width:70%}
+.kpis div:nth-child(2) i{width:85%}.kpis div:nth-child(3) i{width:92%}.kpis div:nth-child(4) i{width:78%}.kpis div:nth-child(5) i{width:60%}
+.note{font-size:13.5px;color:var(--soft);margin-top:-8px}
+.more{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:16px;margin-top:28px}
+.mini{border:1px solid var(--line);border-radius:14px;padding:20px;display:grid;gap:8px;align-content:start}
+.mini p{color:var(--soft)}
+.services{background:var(--pink)}
+.services h2,.services .intro{color:var(--pinkk)}
+.svc{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:18px;margin-top:32px}
+.card{background:var(--bg);border-radius:16px;padding:24px;display:flex;flex-direction:column;gap:12px}
+.card ul{margin:0;padding-inline-start:20px;color:var(--soft)}
+.card .btn{margin-top:auto;background:var(--em);color:var(--onem);justify-content:center}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:0;margin-top:32px;border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.steps div{padding:22px;border-inline-end:1px solid var(--line)}
+.steps div:last-child{border:0}
+.steps b{display:block;font-size:18px;margin-bottom:6px}
+.steps p{color:var(--soft)}
+@media(max-width:600px){.steps div{border-inline-end:0;border-bottom:1px solid var(--line)}}
+details{border-bottom:1px solid var(--line);padding:16px 0}
+summary{cursor:pointer;font-weight:700;font-size:18px;min-height:44px;display:flex;align-items:center}
+details p{color:var(--soft);margin-top:8px;max-width:48em}
+.faq{margin-top:24px;max-width:860px}
+.contact{background:#0b0b0b;color:#fff}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:32px;align-items:center}
+@media(max-width:860px){.contact .wrap{grid-template-columns:minmax(0,1fr)}}
+.contact p{color:#cfd8d3;margin-top:12px}
+.links{display:grid;gap:10px}
+.links a{display:flex;align-items:center;justify-content:space-between;min-height:52px;padding:0 18px;border-radius:12px;background:#16221c;color:#fff;text-decoration:none;font-weight:700}
+.links a:hover{background:#1f3329}
+.links .fill{outline-color:#ffd6e0}
+footer{padding-block:24px;font-size:14px;color:var(--soft)}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="brand" href="#top">Hassnain Abbas</a>
+    <nav aria-label="Sections">
+      <a href="#work">Work</a>
+      <a href="#services">Services</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact">Hire me</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+<div class="hero">
+  <div class="wrap">
+    <div>
+      <h1>Zoho developer for CRM automation, Deluge scripts, Creator apps and Analytics dashboards</h1>
+      <p class="lead">I'm Hassnain Abbas, a full-time Zoho developer with nearly 3 years of hands-on work. I write the Deluge code myself, build Zoho Creator apps, automate Zoho CRM, and connect Zoho to outside APIs, so your team stops doing the same work by hand.</p>
+      <div class="cta">
+        <a class="btn light" href="#work">See my work</a>
+        <a class="btn dark" href="https://www.fiverr.com/zoho_automator" data-fill="fiverr-profile">Hire me on Fiverr</a>
+      </div>
+    </div>
+    <div class="flow">
+      <svg viewBox="0 0 560 380" role="img" aria-label="How a typical build works: a Zoho Creator or CRM form triggers Deluge, which calls APIs, syncs Zoho People, saves files to WorkDrive, sends a PDF report and feeds a Zoho Analytics dashboard">
+        <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#00804f"/></marker></defs>
+        <g font-family="Schibsted Grotesk, system-ui, sans-serif">
+          <rect x="16" y="150" width="140" height="80" rx="12" fill="#ffd6e0"/>
+          <text x="86" y="184" text-anchor="middle" font-size="16" font-weight="700" fill="#7a2440">Form submitted</text>
+          <text x="86" y="206" text-anchor="middle" font-size="13" fill="#7a2440">Creator or CRM</text>
+          <rect x="210" y="130" width="140" height="120" rx="14" fill="#00a86b"/>
+          <text x="280" y="180" text-anchor="middle" font-size="22" font-weight="800" fill="#fff">Deluge</text>
+          <text x="280" y="204" text-anchor="middle" font-size="13" fill="#eafff5">custom functions</text>
+          <text x="280" y="222" text-anchor="middle" font-size="13" fill="#eafff5">and workflows</text>
+          <line x1="156" y1="190" x2="204" y2="190" stroke="#00804f" stroke-width="3" marker-end="url(#ah)"/>
+          <g fill="#f2faf6" stroke="#cfe3d8">
+            <rect x="404" y="16" width="140" height="56" rx="10"/>
+            <rect x="404" y="88" width="140" height="56" rx="10"/>
+            <rect x="404" y="160" width="140" height="56" rx="10"/>
+            <rect x="404" y="232" width="140" height="56" rx="10"/>
+            <rect x="404" y="304" width="140" height="56" rx="10"/>
+          </g>
+          <g font-size="14" font-weight="700" fill="#0b0b0b" text-anchor="middle">
+            <text x="474" y="49">REST API call</text>
+            <text x="474" y="121">Zoho People sync</text>
+            <text x="474" y="193">WorkDrive folder</text>
+            <text x="474" y="265">PDF report sent</text>
+            <text x="474" y="337">Analytics KPIs</text>
+          </g>
+          <g stroke="#00804f" stroke-width="2.5" fill="none" marker-end="url(#ah)">
+            <path d="M350 160 C 380 120, 380 50, 398 44"/>
+            <path d="M350 175 C 378 150, 380 118, 398 116"/>
+            <path d="M350 190 L 398 188"/>
+            <path d="M350 205 C 378 230, 380 258, 398 260"/>
+            <path d="M350 220 C 380 260, 380 326, 398 332"/>
+          </g>
+        </g>
+      </svg>
+    </div>
+  </div>
+</div>
+
+<div class="skills">
+  <div class="wrap" aria-label="Tools I work with">
+    <span class="chip">Zoho CRM</span><span class="chip">Deluge</span><span class="chip">Zoho Creator</span><span class="chip">Zoho Analytics</span><span class="chip">Zoho People</span><span class="chip">Zoho WorkDrive</span><span class="chip">Zoho Desk</span><span class="chip">Zoho Campaigns</span><span class="chip">Zoho Flow</span><span class="chip">REST APIs and webhooks</span><span class="chip">Zapier</span>
+  </div>
+</div>
+
+<section id="work">
+  <div class="wrap">
+    <h2>Zoho projects I've built</h2>
+    <p class="intro">Each case study shows the problem, what I built and what changed.</p>
+
+    <div class="cases">
+
+      <article class="case">
+        <div class="side">
+          <span class="tag">Zoho Creator app</span>
+          <h3>Field crew time tracking app with two-way Zoho People sync</h3>
+          <p>A company with field crews tracked hours on manual time sheets, and leave data sat in a separate HR system.</p>
+          <div class="tools"><span>Zoho Creator</span><span>Deluge</span><span>Zoho People API</span><span>Role-based portals</span><span>Approval workflows</span></div>
+        </div>
+        <div class="body">
+          <div>
+            <h4>What I built</h4>
+            <ul>
+              <li>A portal where field crew check in and out, log time and daily logs, request PTO, and see their projects and submitted documents.</li>
+              <li>Monthly view of approved and total hours, and which entries are still pending in the bi-weekly approval cycle.</li>
+              <li>When HR adds an employee in Zoho People, they are created in the app as a user with the right role.</li>
+              <li>Two-way leave sync: the live leave balance comes from Zoho People, a PTO request creates the leave there, and the approve or reject decision and new balance flow back into the app.</li>
+              <li>Hour approvals for project and commercial managers, and a live admin dashboard of who is checked in, pending approvals and approved hours.</li>
+            </ul>
+          </div>
+          <p class="result">No double data entry between HR and the field app, and HR keeps its usual leave approval process.</p>
+        </div>
+      </article>
+
+      <article class="case">
+        <div class="side">
+          <span class="tag">Deluge scripting</span>
+          <h3>Daily site log form that builds and sends a branded PDF report</h3>
+          <p>Managers wrote site visit reports by hand, and the client waited for them.</p>
+          <div class="tools"><span>Deluge</span><span>Zoho Creator</span><span>OpenWeatherMap API</span><span>Zoho WorkDrive API</span><span>HTML to PDF</span></div>
+        </div>
+        <div class="body">
+          <div>
+            <h4>What I built</h4>
+            <ul>
+              <li>When a project is picked, Deluge reads the street, city, state and zip from the project details, geocodes it and calls a weather API for current conditions and the forecast.</li>
+              <li>Temperature, humidity, rainfall, wind speed and compass direction fill in by themselves, and the ground condition (dry, wet, snowy or foggy) is worked out from the weather code.</li>
+              <li>Daily status with reasons, a site checklist and photo upload, with notes required when work is affected.</li>
+              <li>On submit, photos go to a new WorkDrive folder named with the date and time, and a branded PDF report is generated from an HTML template and sent to the client. A button sends it to more people.</li>
+              <li>Deluge runs on every form event: on load, on user input, on validate, on submit and on a button.</li>
+            </ul>
+          </div>
+          <p class="result">One form submit produces and sends the client's report, with no one writing it by hand.</p>
+        </div>
+      </article>
+
+      <article class="case">
+        <div class="side">
+          <span class="tag">Zoho CRM automation</span>
+          <h3>Inquiry follow-up emails and duplicate-free leads in Zoho CRM</h3>
+          <p>An event entertainment company offers six services. Web inquiries needed the right follow-up emails, with no duplicate leads and no extra paid Zoho products.</p>
+          <div class="tools"><span>Zoho CRM</span><span>Webforms</span><span>Workflow rules</span><span>Scheduled actions</span><span>Email templates</span></div>
+        </div>
+        <div class="body">
+          <div>
+            <h4>What I built</h4>
+            <ul>
+              <li>A webform into Leads with a duplicate check on email, so a repeat inquiry updates the existing lead instead of creating a new one.</li>
+              <li>A multi-select field for the services the customer picked.</li>
+              <li>One workflow rule per service that sends that service's own rich email, with its subject line, photos and links.</li>
+              <li>One shared follow-up email, scheduled two days later, that goes out once however many services were picked.</li>
+              <li>Clean, merge-field based email templates built in Zoho CRM's own editor.</li>
+            </ul>
+          </div>
+          <p class="result">A customer who picks three services gets four focused emails instead of six repeated ones, and the CRM stays free of duplicates.</p>
+        </div>
+      </article>
+
+
+      <article class="case">
+        <div class="side">
+          <span class="tag">Zoho Analytics dashboard</span>
+          <h3>Team performance dashboard fed by daily audits in Zoho Creator</h3>
+          <p>A services company with many remote teams tracked productivity and attendance in spreadsheets, so managers had no single view.</p>
+          <div class="tools"><span>Zoho Analytics</span><span>Zoho Creator</span><span>Scheduled data sync</span><span>KPI dashboards</span><span>Filters</span></div>
+        </div>
+        <div class="body">
+          <div class="kpis" role="img" aria-label="Dashboard layout with five KPI cards: active agents, average productivity, average attendance, schedule adherence and total tasks">
+            <div><b>Active agents</b><i></i></div>
+            <div><b>Avg productivity</b><i></i></div>
+            <div><b>Avg attendance</b><i></i></div>
+            <div><b>Schedule adherence</b><i></i></div>
+            <div><b>Total tasks</b><i></i></div>
+          </div>
+          <div>
+            <h4>What I built</h4>
+            <ul>
+              <li>Daily audit forms in Zoho Creator where team leads record tasks, attendance and schedule adherence.</li>
+              <li>A scheduled sync from Creator into Zoho Analytics, so there are no manual exports.</li>
+              <li>Five KPI cards: active agents, average productivity, average attendance, schedule adherence and total tasks.</li>
+              <li>Eight filters: date, region, territory, territory manager, team manager, team lead, client and agent.</li>
+              <li>Views for agent tracks, team lead tracks and audit results, with the reason behind each low score, such as a holiday or low task volume.</li>
+            </ul>
+          </div>
+          <p class="result">Managers see every team on one screen, from one source of truth, with low scores explained.</p>
+        </div>
+      </article>
+    </div>
+
+    <h3 style="margin-top:48px">More work</h3>
+    <div class="more">
+      <div class="mini">
+        <span class="tag" style="align-self:flex-start;background:var(--pink);color:var(--pinkk);font-weight:700;font-size:14px;padding:4px 10px;border-radius:6px">Zoho Creator app</span>
+        <b>Automated medical reimbursement system</b>
+        <p>A reimbursement process moved into a Zoho Creator app, with the steps automated in Deluge.</p>
+      </div>
+      <div class="mini">
+        <span class="tag" style="align-self:flex-start;background:var(--pink);color:var(--pinkk);font-weight:700;font-size:14px;padding:4px 10px;border-radius:6px">Zoho CRM integration</span>
+        <b>Zoho CRM to Google Sheets automation</b>
+        <p>Zoho CRM records sent to a Google Sheets report automatically through Zapier.</p>
+      </div>
+      <div class="mini">
+        <span class="tag" style="align-self:flex-start;background:var(--pink);color:var(--pinkk);font-weight:700;font-size:14px;padding:4px 10px;border-radius:6px">API integration</span>
+        <b>Microsoft Teams and Zoom meeting tracking in Zoho Creator</b>
+        <p>Deluge functions read calendars through the Microsoft Graph API, save each meeting once (deduplicated across attendees), and run as scheduled sync jobs that feed activity reports.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="services" class="services">
+  <div class="wrap">
+    <h2>What I can build for you</h2>
+    <p class="intro">Pick the service that fits. Each one opens my matching Fiverr gig or profile.</p>
+    <div class="svc">
+      <div class="card">
+        <h3>Zoho CRM workflows with Deluge</h3>
+        <ul>
+          <li>Custom functions, workflow rules and Blueprints</li>
+          <li>Webforms and duplicate checks on leads</li>
+          <li>Automated email follow-ups</li>
+        </ul>
+        <a class="btn" href="https://www.fiverr.com/zoho_automator/automate-zoho-crm-workflows-using-deluge-and-custom-functions" data-fill="gig-crm">Order on Fiverr</a>
+      </div>
+      <div class="card">
+        <h3>Write or fix Deluge scripts</h3>
+        <ul>
+          <li>Custom functions in Creator and CRM</li>
+          <li>REST API calls with invokeurl</li>
+          <li>PDF reports and WorkDrive file automation</li>
+        </ul>
+        <a class="btn" href="https://www.fiverr.com/zoho_automator" data-fill="gig-deluge">See my Fiverr gigs</a>
+      </div>
+      <div class="card">
+        <h3>Custom Zoho Creator app</h3>
+        <ul>
+          <li>Business apps, portals and forms</li>
+          <li>Approval workflows and dashboards</li>
+          <li>Sync with Zoho People, CRM and other apps</li>
+        </ul>
+        <a class="btn" href="https://www.fiverr.com/zoho_automator/write-custom-zoho-deluge-script-and-zoho-client-script-for-automation" data-fill="gig-creator">Order on Fiverr</a>
+      </div>
+      <div class="card">
+        <h3>Zoho Analytics dashboards</h3>
+        <ul>
+          <li>Data synced from Creator or CRM on a schedule</li>
+          <li>KPI dashboards with filters</li>
+          <li>Reports that update on a schedule</li>
+        </ul>
+        <a class="btn" href="https://www.fiverr.com/zoho_automator/setup-zoho-analytics-create-custom-reports-and-dashboards" data-fill="gig-analytics">Order on Fiverr</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>How I work</h2>
+    <div class="steps">
+      <div><b>Questions first</b><p>I ask what you need and how your team works today.</p></div>
+      <div><b>A short written plan</b><p>You get the approach and a time estimate before I start.</p></div>
+      <div><b>Regular updates</b><p>You see progress as it happens and get quick replies.</p></div>
+      <div><b>Clean handover</b><p>Commented Deluge code, a short guide, and support after delivery.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="faq" style="padding-top:0">
+  <div class="wrap">
+    <h2>Questions buyers ask</h2>
+    <div class="faq">
+      <details><summary>Can you write or fix a Zoho Deluge script?</summary><p>Yes. I write Deluge every day: custom functions, form workflows on load, input, validate and submit, API calls with invokeurl, PDF reports from HTML templates, and WorkDrive file automation. I can also find and fix bugs in a script you already have.</p></details>
+      <details><summary>Can you build a custom Zoho Creator app?</summary><p>Yes. I build Zoho Creator apps with role-based portals, approval workflows, dashboards and reports, and I connect them to Zoho People, Zoho CRM, WorkDrive and outside APIs.</p></details>
+      <details><summary>Can you stop duplicate leads in Zoho CRM and automate follow-up emails?</summary><p>Yes. I set up webforms with a duplicate check on email that updates the existing lead, then workflow rules and scheduled actions that send the right email templates, without extra paid Zoho products.</p></details>
+      <details><summary>Do you build Zoho Analytics dashboards?</summary><p>Yes. I sync data from Zoho Creator or Zoho CRM into Zoho Analytics, build KPI dashboards with filters, and set up reports that update on a schedule.</p></details>
+      <details><summary>How do we start a Zoho project?</summary><p>Send me a message on Fiverr with what you want to automate or fix in Zoho. I ask a few questions, send a short written plan and a time estimate, and start once you agree.</p></details>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="wrap">
+    <div>
+      <h2>Tell me what you want to automate in Zoho</h2>
+      <p>Send a message with what you want to build or fix, and I'll reply with how I'd approach it and a time estimate.</p>
+    </div>
+    <div class="links">
+      <a href="https://www.fiverr.com/zoho_automator" data-fill="fiverr-profile">Message me on Fiverr <span aria-hidden="true">→</span></a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">© 2026 Hassnain Abbas · Zoho developer.</div>
+</footer>
+
+</body>
+</html>
